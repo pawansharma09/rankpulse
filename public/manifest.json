@@ -1,0 +1,30 @@
+{
+  "name": "RankPulse — CBT Exam Simulator & Study Coach",
+  "short_name": "RankPulse",
+  "description": "TCS iON-style CBT mock tests, 300 bilingual questions, 1v1 Live Quiz Duels, Mistake Notebook, and Formula Vault for RRB NTPC, RRB JE, SSC & Banking.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0f172a",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "categories": ["education", "productivity"]
+}
